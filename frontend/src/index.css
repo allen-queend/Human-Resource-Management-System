@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-50 text-slate-800; font-family: system-ui, sans-serif; }
+.btn { @apply px-4 py-2 rounded-lg font-medium transition; }
+.btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700; }
+.btn-outline { @apply border border-slate-300 hover:bg-slate-100; }
+.btn-danger { @apply bg-red-600 text-white hover:bg-red-700; }
+.input { @apply w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none; }
+.card { @apply bg-white rounded-xl shadow-sm border border-slate-200 p-5; }
+.table { @apply w-full text-sm; }
+.table th { @apply text-left py-2 px-3 bg-slate-100 font-semibold; }
+.table td { @apply py-2 px-3 border-b border-slate-100; }
